@@ -8,4 +8,12 @@
 
 Joga no Telegram · Play on Telegram · Juega en Telegram
 
+<br>
+
+<a href="https://yoshicat-redes.pages.dev">
+  <img src="Screenshot_20261201_015022_Gallery.png" alt="YoshiCat" width="360">
+</a>
+
+Redes do YoshiCat · YoshiCat's socials · Redes de YoshiCat
+
 </div>
